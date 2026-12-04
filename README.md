@@ -161,7 +161,9 @@ Nine questions were tested against Amazon Q twice, before and after configuring 
 ### Built with
 
 **AWS** · Amazon QuickSight (deployed, region `us-west-2`) · SPICE in-memory engine · Amazon Q natural-language querying · QuickSight semantic Topic modelling
+
 **Techniques** · Multi-source LEFT joins · fan-out-safe aggregation · calculated fields · parameters and cross-sheet actions · cross-dataset filtering
+
 **Validation** · pandas profiling for independent ground truth
 
 <br>
