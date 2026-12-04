@@ -168,4 +168,4 @@ Nine questions were tested against Amazon Q twice, before and after configuring 
 
 <br>
 
-<sub>Built by **María Camila Gonzalez Nuñez** · NovaTech is a fictional company and the datasets are synthetic. Every figure in this repository was independently verified against the source files before publication.</sub>
+<sub>Built by **Maria Camila Gonzalez Nuñez** · NovaTech is a fictional company and the datasets are synthetic. Every figure in this repository was independently verified against the source files before publication.</sub>
