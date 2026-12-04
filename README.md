@@ -1,7 +1,9 @@
 # NovaTech Revenue Intelligence Dashboard
 
 **A three-view business intelligence system unifying marketing, sales and support data for a B2B SaaS revenue team. Built and deployed on AWS with Amazon QuickSight, with natural-language querying through Amazon Q.**
+
 **[View the case study site →](https://marianunez-data.github.io/novatech-revenue-intelligence/)**
+
 <p align="center">
   <img src="docs/ch.png" width="90%" alt="Customer Health view">
 </p>
@@ -28,9 +30,9 @@ The brief was specific: one place the whole revenue team can go instead of three
 flowchart TB
     subgraph SRC["Source layer"]
         direction LR
-        A["novatech_crm_deals.csv<br/><b>499 rows · 22 cols</b>"]
-        B["novatech_marketing_campaigns.csv<br/><b>2,240 rows · 23 cols</b>"]
-        C["novatech_support_tickets.csv<br/><b>3,000 rows · 24 cols</b>"]
+        A["novatech_crm_deals.csv<br/><b>499 rows</b>"]
+        B["novatech_marketing_campaigns.csv<br/><b>2,240 rows</b>"]
+        C["novatech_support_tickets.csv<br/><b>3,000 rows</b>"]
     end
 
     subgraph PREP["Preparation layer · QuickSight dataset editor"]
@@ -82,7 +84,7 @@ flowchart TB
     class L nlq
 ```
 
-**Anchor and join type.** CRM deals is the anchor table, left-joined to marketing and then to support on `account_id`. Revenue is the spine of the analysis, so anchoring on deals keeps every deal in the result whether or not the account has marketing or support activity. That is what makes it visible that the highest-revenue account in the business was never marked as converted in marketing.
+**Anchor and join type.** CRM deals is the anchor table, left-joined to marketing and then to support on `account_id`. Revenue is the spine of the analysis, so anchoring on deals keeps every deal in the result whether or not the account has marketing or support activity. That is what makes it visible that an account with $20,912 in won revenue was never marked as converted in marketing.
 
 ## What was built
 
